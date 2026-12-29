@@ -1,8 +1,8 @@
 # superstore-sales-dashboard
 
-![Sales by region and quarterly trend](dashboard-1.png)
+![Sales by region and quarterly trend](Dashboard%201.png)
 
-![Profit by sub-category](dashboard-2.png)
+![Profit by sub-category](Dashboard%202.png)
 
 **Goal:** Find where sales and profit come from, and how sales change over time.
 
